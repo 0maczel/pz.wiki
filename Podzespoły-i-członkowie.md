@@ -1,5 +1,5 @@
 Podzespół zajmujący się częścią Web-ową projektu:
-Mateusz Smęt
+Mateusz Smęt</br>
 Marcin Nieściur
 Mateusz Nawrot
 
