@@ -1,0 +1,1 @@
+Celem projektu jest stworzenie systemu monitorowania rozproszonych zasobów komputerowych, takich jak: obciążenia CPU, zużycia pamięci RAM.
