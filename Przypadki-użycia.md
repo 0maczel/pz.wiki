@@ -14,5 +14,5 @@
     4. Monitor wysyła dane do Serwera.
     5. Dane zostają wyświetlone w przeglądarce użytkownika.
 * Problemy:
-+ Brak dostępu do internetu.
-+ Brak danych w bazie danych.
+    + Brak dostępu do internetu.
+    + Brak danych w bazie danych.
