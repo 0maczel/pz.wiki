@@ -4,6 +4,7 @@ Projekt systemu. Jego głównymi elementami ma być projekt interfejsu REST, tj.
 projekt działania podstawowych scenariuszy użycia systemu z wykorzystaniem interfejsów REST.
 ## Produkty:
 * Dokument opisujący projekt API.
+
 ## Zrealizowano:
 
 
@@ -13,6 +14,7 @@ Spełnione są wymagania 1-4. Działa kilka sensorów rozmieszczonych na różny
 najmniej dwie metryki (np. obciążenie CPU i zużycie pamięci).
 ## Produkty:
 * Prototyp systemu + demonstracja działania.
+
 ## Zrealizowano:
 
 
@@ -24,4 +26,5 @@ Spełnione są pozostałe wymagania (5-10).
 * Pakiety instalacyjne systemu.
 * Podręcznik instalacji.
 * Podręcznik użytkownika.
+
 ## Zrealizowano:
