@@ -94,48 +94,75 @@
     + Brak danych do stworzenia pomiaru.
 
 # UC00X
-* **Opis:** Klient ma możliwość usunięcia pomiaru złożonego z Monitora.
+* **Opis:** Monitor zapisuje pomiary złożone do bazy.
 * **Aktorzy:** Użytkownik, Twórcy, Prowadzący
-* **Cel:** Klient usuwa pomiar złożony z Monitora.
-* **Warunki początkowe:** Użytkownik wybiera pomiar złożony do usunięcia.
-* **Warunki końcowe:** Monitor usuwa pomiar z bazy danych.
-* **Założenia:** Dostęp do internetu. Użytkownik stworzył wcześniej pomiar złożony.
-* **Częstotliwość:** Rzadziej niż raz na tydzień.
+* **Cel:** Archiwizacja pomiarów przez Monitory.
+* **Warunki początkowe:** Użytkownik tworzy nowy pomiar złożony.
+* **Warunki końcowe:** W bazie danych dostępne są pomiary złożone użytkowników.
+* **Założenia:** Dostęp do internetu. Użytkownik tworzy pomiar złożony.
+* **Częstotliwość:** Raz na tydzień.
 * **Podstawowy przebieg:**
-    1. Użytkownik loguje się do systemu.
-    2. Użytkownik z poziomu przeglądarki wybiera pomiary złożone.
-    3. Użytkownik wybiera pomiar złożony do usunięcia.
-    3. Serwer GUI wysyła informacje do Monitorów.
-    4. Monitor usuwa wybrany przez użytkownika pomiar złożony z bazy danych.
-    5. Monitor wysyła listę dostępnych pomiarów złożonych do Serwera.
-    6. Dane zostają wyświetlone w przeglądarce w postaci listy wartości.
+    1. Użytkownik tworzy nowy pomiar.
+    2. Serwer GUI wysyła informacje do Monitorów.
+    3. Monitor tworzy pomiar złożony zgodnie z wyborem użytkownika.
+    4. Monitor zapisuje pomiar złożony w bazie danych.
 * **Problemy:**
     + Brak dostępu do internetu.
     + Brak danych do stworzenia pomiaru.
 
 # UC00X
-* **Opis:** 
+* **Opis:** Klient ma możliwość usunięcia pomiaru złożonego z Monitora.
 * **Aktorzy:** Użytkownik, Twórcy, Prowadzący
-* **Cel:** 
-* **Warunki początkowe:** 
-* **Warunki końcowe:** 
-* **Założenia:** 
-* **Częstotliwość:** 
+* **Cel:** Klient usuwa pomiar złożony z Monitora.
+* **Warunki początkowe:** Użytkownik wybiera pomiar złożony do usunięcia.
+* **Warunki końcowe:** Monitor usuwa pomiar z bazy danych.
+* **Założenia:** Dostęp do internetu. Użytkownik stworzył wcześniej pomiar złożony. Użytkownik może usunąć tylko pomiar który sam stworzył.
+* **Częstotliwość:** Rzadziej niż raz na tydzień.
 * **Podstawowy przebieg:**
-    1. 
+    1. Użytkownik loguje się do systemu.
+    2. Użytkownik z poziomu przeglądarki wybiera pomiary złożone.
+    3. Użytkownik wybiera pomiar złożony do usunięcia.
+    4. Serwer GUI wysyła informacje do Monitorów.
+    5. Monitor usuwa wybrany przez użytkownika pomiar złożony z bazy danych.
+    6. Monitor wysyła listę dostępnych pomiarów złożonych do Serwera.
+    7. Dane zostają wyświetlone w przeglądarce w postaci listy wartości.
 * **Problemy:**
-    + 
-
+    + Brak dostępu do internetu.
+    + Brak danych do stworzenia pomiaru.
 
 # UC00X
-* **Opis:** 
+* **Opis:** Użytkownik może tworzyć wykresy wielu historycznych pomiarów.
 * **Aktorzy:** Użytkownik, Twórcy, Prowadzący
-* **Cel:** 
-* **Warunki początkowe:** 
-* **Warunki końcowe:** 
-* **Założenia:** 
-* **Częstotliwość:** 
+* **Cel:** Prezentacje graficzna archiwizowanych pomiarów.
+* **Warunki początkowe:** Użytkownik posiada w bazie stworzone przez siebie pomiary złożone.
+* **Warunki końcowe:** W przeglądarce wyświetlone są pomiary w postaci wykresu.
+* **Założenia:** Użytkownik zalogował się do systemu. Na wykresie może znajdować się wiele pomiarów (wspólna oś X, wiele osi Y).
+* **Częstotliwość:** Rzadziej niż raz na tydzień. 
 * **Podstawowy przebieg:**
-    1. 
+    1. Użytkownik w przeglądarce wybiera pomiary złożone.
+    2. Serwer GUI wysyła zapytanie do Monitorów.
+    3. Monitor pobiera pomiary złożone stworzone przez użytkownika.
+    4. Monitor wysyła dane do Serwera.
+    5. Dane zostają wyświetlone w przeglądarce w postaci listy wartości. 
+    6. Użytkownik wybiera pomiary do wyświetlenia na wykresie.
+    7. Dane zostają wyświetlone w przeglądarce użytkownika w postaci wykresu.
 * **Problemy:**
-    + 
+    + Brak dostępu do internetu.
+    + Brak zapisanych pomiarów.
+
+# UC00X
+* **Opis:** Klient automatyczny wyświetlający 10 najbardziej obciążonych maszyn w systemie. 
+* **Aktorzy:** Użytkownik, Twórcy, Prowadzący
+* **Cel:** Wyświetlenie informacji o najbardziej obciążonych maszynach.
+* **Warunki początkowe:** Klient jest podłączony do monitora.
+* **Warunki końcowe:** Klient prezentuje 10 najbardziej obciążonych maszyn w systemie.
+* **Założenia:** Klient może podłączyć się do kilku monitorów jednocześnie. Klient odświeża informacje w regularnych odstępach czasu.
+* **Częstotliwość:** Działanie ciągłe. 
+* **Podstawowy przebieg:**
+    1. Klient wysyła zapytanie do monitora.
+    2. Monitor pobiera dane z bazy danych.
+    3. Monitor wysyła dane do Klienta automatycznego.
+    4. Klient automatyczny wypisuje 10 najbardziej obciążonych maszyn.
+* **Problemy:**
+    + Brak dostępu do internetu
+    + Brak maszyn w systemie
