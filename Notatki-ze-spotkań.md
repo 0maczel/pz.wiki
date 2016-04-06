@@ -1,16 +1,16 @@
 Agenda 05.04:
-1) Kto idzie w czwartek (14.04) - przedstawiciele zespołów
+- Kto idzie w czwartek (14.04) - przedstawiciele zespołów
 	a) Weba - Marcin
 	b) Monitora - Łukasz
 	c) Sensory - Paweł
 	d) Klient aut - Darek
 	e) Dokumentacja -Misiek
-2)Diagramy interakcji-  
+- Diagramy interakcji-  
 	a) Weba - monitor : ? Do ustalenia (Marcin?)
 	c) Sensory - monitor :  Paweł
 	d) Klient aut - monitor - Darek+Krzysztof	
 
-3)Komponenty - projekty komponentów na WIKI 
+- Komponenty - projekty komponentów na WIKI 
 	a) Web
 	b) Monitora + modyfikacja Rest API
 	c) Sensory
