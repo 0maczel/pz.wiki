@@ -12,7 +12,7 @@ Podzespół zajmujący się częścią Sensorów:
 * Michał Jagieła
 
 Podzespół zajmujący się klientem automatycznym:
-* Dariusz Dududa
+* Dariusz Duda
 * Krzysztof Halwa
 
 Dodatkowe zadania:
