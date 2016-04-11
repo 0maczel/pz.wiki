@@ -5,7 +5,8 @@ Lista monitorów jako „base URI” powinna być określona przed uruchomieniem
 
 Klient automatyczny w zależności od wymagań klienta może działać w dwóch trybach:
 * globalny – wyświetlanie najbardziej obciążonych procesorów czy pamięci, niezależnie od przypisania do konkretnego monitora
-* lokalny – dla każdego monitora jest wyświetlane n-najbardziej obciążonych jednostek. Poza powyższą funkcjonalnością klient powinien mieć możliwość zdefiniowania częstotliwości odświeżania statystyk.
+* lokalny – dla każdego monitora jest wyświetlane n-najbardziej obciążonych jednostek. 
+Poza powyższą funkcjonalnością klient powinien mieć możliwość zdefiniowania częstotliwości odświeżania statystyk.
 
 Takie podejście do problemu zakłada skorzystanie z dwóch metod udostępnionych przez REST API monitora:
 * GET na /resources  → w celu znalezienia aktualnie pracujących sensorów (odświeżanie aktualnych resource id)
