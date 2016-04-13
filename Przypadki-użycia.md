@@ -36,7 +36,25 @@
     + Błędnie podane dane logowania.
     + Podane dane nie znajdują się w bazie.
 
-# UC00X
+# UC003
+* **Opis:** Wyświetlenie w przeglądarce listy kilku najnowszych wartości udostępnionych przez Monitor. 
+* **Aktorzy:** Użytkownik, Twórcy, Prowadzący
+* **Cel:** Wyświetlenie najnowszych pomiarów dostarczonych przez sensory do monitora.
+* **Warunki początkowe:** Użytkownik loguje się do systemu
+* **Warunki końcowe:** W przeglądarce widoczne jest kilka najnowszych pomiarów dostępnych w monitorze.
+* **Założenia:** Wymagane połączenie z internetem. Użytkownik musi się zalogować.
+* **Częstotliwość:** Kilka razy dziennie.
+* **Podstawowy przebieg:**
+    1. Użytkownik loguje się do systemu
+    2. Monitor uzyskuje informacje o zalogowaniu użytkownika.
+    3. Monitor pobiera kilka ostatnich wartości, dostarczonych mu przez sensory, z bazy.
+    4. Monitor wysyła pobrane wartości.
+    5. Dane zostają wyświetlone w przeglądarce jako lista wartości. 
+* **Problemy:**
+    + Brak dostępu do internetu
+    + Brak dostępnych pomiarów
+
+# UC004
 * **Opis:** Klient ma możliwość pobrania z Monitora listy wszystkich monitorowanych zasobów i dostarczanych dla nich
 * pomiarów.
 * **Aktorzy:** Użytkownik, Twórcy, Prowadzący
@@ -55,7 +73,7 @@
     + Brak dostępu do internetu.
     + Brak danych w bazie danych.
 
-# UC00X
+# UC005
 * **Opis:** Klient ma możliwość przeszukiwania monitora używając prostych zapytań.
 * **Aktorzy:** Użytkownik, Twórcy, Prowadzący
 * **Cel:** Znalezienie i pobranie monitorowanych zasobów spełniających warunki zapytania użytkownika.
@@ -73,25 +91,7 @@
     + Brak dostępu do internetu.
     + Brak danych w bazie danych odpowiadających zapytaniu.
 
-# UC00X
-* **Opis:** Wyświetlenie w przeglądarce listy kilku najnowszych wartości udostępnionych przez Monitor. 
-* **Aktorzy:** Użytkownik, Twórcy, Prowadzący
-* **Cel:** Wyświetlenie najnowszych pomiarów dostarczonych przez sensory do monitora.
-* **Warunki początkowe:** Użytkownik loguje się do systemu
-* **Warunki końcowe:** W przeglądarce widoczne jest kilka najnowszych pomiarów dostępnych w monitorze.
-* **Założenia:** Wymagane połączenie z internetem. Użytkownik musi się zalogować.
-* **Częstotliwość:** Kilka razy dziennie.
-* **Podstawowy przebieg:**
-    1. Użytkownik loguje się do systemu
-    2. Monitor uzyskuje informacje o zalogowaniu użytkownika.
-    3. Monitor pobiera kilka ostatnich wartości, dostarczonych mu przez sensory, z bazy.
-    4. Monitor wysyła pobrane wartości.
-    5. Dane zostają wyświetlone w przeglądarce jako lista wartości. 
-* **Problemy:**
-    + Brak dostępu do internetu
-    + Brak dostępnych pomiarów
-
-# UC00X
+# UC006
 * **Opis:** Wyświetlenie w przeglądarce wybranych pomiarów na dynamicznym wykresie.
 * **Aktorzy:** Użytkownik, Twórcy, Prowadzący
 * **Cel:** Graficzna prezentacja pomiarów na dynamicznym wykresie.
@@ -112,7 +112,7 @@
     + Brak działających sensorów.
     + Brak danych w bazie danych.
 
-# UC00X
+# UC007
 * **Opis:** Klient ma możliwość stworzenia nowego złożonego pomiaru w Monitorze.
 * **Aktorzy:** Użytkownik, Twórcy, Prowadzący
 * **Cel:** Klient tworzy pomiar złożony: agregację przez obliczenie średniej ruchomej.
@@ -131,7 +131,7 @@
     + Brak dostępu do internetu.
     + Brak danych do stworzenia pomiaru.
 
-# UC00X
+# UC008
 * **Opis:** Monitor zapisuje pomiary złożone do bazy.
 * **Aktorzy:** Użytkownik, Twórcy, Prowadzący
 * **Cel:** Archiwizacja pomiarów przez Monitory.
@@ -148,7 +148,7 @@
     + Brak dostępu do internetu.
     + Brak danych do stworzenia pomiaru.
 
-# UC00X
+# UC009
 * **Opis:** Klient ma możliwość usunięcia pomiaru złożonego z Monitora.
 * **Aktorzy:** Użytkownik, Twórcy, Prowadzący
 * **Cel:** Klient usuwa pomiar złożony z Monitora.
@@ -168,7 +168,7 @@
     + Brak dostępu do internetu.
     + Brak danych do stworzenia pomiaru.
 
-# UC00X
+# UC010
 * **Opis:** Użytkownik może tworzyć wykresy wielu historycznych pomiarów.
 * **Aktorzy:** Użytkownik, Twórcy, Prowadzący
 * **Cel:** Prezentacje graficzna archiwizowanych pomiarów.
@@ -188,7 +188,7 @@
     + Brak dostępu do internetu.
     + Brak zapisanych pomiarów.
 
-# UC00X
+# UC011
 * **Opis:** Klient automatyczny wyświetlający 10 najbardziej obciążonych maszyn w systemie. 
 * **Aktorzy:** Użytkownik, Twórcy, Prowadzący
 * **Cel:** Wyświetlenie informacji o najbardziej obciążonych maszynach.
