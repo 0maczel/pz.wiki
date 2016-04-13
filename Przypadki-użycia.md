@@ -1,4 +1,23 @@
 # UC00X
+* **Opis:** Klient ma możliwość rejestracji konta w systemie.
+* **Aktorzy:** Użytkownik, Twórcy, Prowadzący
+* **Cel:** Stworzenie nowego konta w systemie.
+* **Warunki początkowe:** Otworzenie strony web systemu w przeglądarce.
+* **Warunki końcowe:** Utworzenie nowego konta użytkownika oraz możliwość zalogowania się do systemu.
+* **Założenia:** System działa zdalnie, potrzebne połączenie z internetem.
+* **Częstotliwość:** Rzadziej niż raz na tydzień.
+* **Podstawowy przebieg:**
+    1. Użytkownik przechodzi na stronę web systemu w przeglądarce.
+    2. Użytkownik przechodzi do rejestracji konta w systemie.
+    3. Użytkownik uzupełnia poprawnie formularz rejestracji.
+    4. System zapisuje użytkownika w bazie danych.
+    5. Użytkownik otrzymuje informację o pozytywnym utworzeniu konta.
+* **Problemy:**
+    + Brak dostępu do internetu.
+    + Błędnie uzupełniony formularz.
+    + Podane dane znajdują się już w bazie.
+
+# UC00X
 * **Opis:** Klient ma możliwość pobrania z Monitora listy wszystkich monitorowanych zasobów i dostarczanych dla nich
 * pomiarów.
 * **Aktorzy:** Użytkownik, Twórcy, Prowadzący
