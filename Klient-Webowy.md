@@ -3,8 +3,8 @@ Adresy URI monitorów zostaną wczytane z pliku konfiguracyjnego wraz ze startem
 Funkcjonalność aplikacji zgodna ze specyfikacją - patrz Projekt specyfikacja PZ 2016.pdf .
 
 Dodatkowe uwagi :
-Konieczność uwierzytelnienia, brak możliwości korzystania z aplikacji przez niezalogowanych użytkowników.
-
+* Konieczność uwierzytelnienia, brak możliwości korzystania z aplikacji przez niezalogowanych użytkowników.
+* Rejestracja konta użytkownika w wybranym monitorze, brak dostępu do zasobów na innych monitorach wymagających uwierzytelnienia i autoryzacji.
 
 Proponowane technologie, biblioteki, języki, narzędzia : 
 * Java, Spring MVC, Maven, charts4j 
