@@ -2,7 +2,7 @@ Wiki projektu tworzonego na potrzeby przedmiotu Programowanie Zespołowego.
 
 Założenia projektowe:<br>
 [Klient automatyczny](https://github.com/0maczel/pz/wiki/Klient-automatyczny---za%C5%82o%C5%BCenia)<br>
-Klient Webowy<br>
+[Klient Webowy](https://github.com/0maczel/pz/wiki/Klient-Webowy)<br>
 Monitor<br>
 Sensor<br>
 
