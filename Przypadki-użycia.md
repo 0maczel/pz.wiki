@@ -1,5 +1,5 @@
-# UC00X
-* **Opis:** Klient ma możliwość rejestracji konta w systemie.
+# UC001
+* **Opis:** Użytkownik ma możliwość rejestracji konta w systemie.
 * **Aktorzy:** Użytkownik, Twórcy, Prowadzący
 * **Cel:** Stworzenie nowego konta w systemie.
 * **Warunki początkowe:** Otworzenie strony web systemu w przeglądarce.
@@ -16,6 +16,25 @@
     + Brak dostępu do internetu.
     + Błędnie uzupełniony formularz.
     + Podane dane znajdują się już w bazie.
+
+# UC002
+* **Opis:** Użytkownik ma możliwość zalogowania się do systemu.
+* **Aktorzy:** Użytkownik, Twórcy, Prowadzący
+* **Cel:** Zalogowanie się do systemu i uzyskanie dostępu do dóbr systemu.
+* **Warunki początkowe:** Użytkownik posiada konto w systemie.
+* **Warunki końcowe:** Użytkownik otrzymuje dostęp do funkcjonalności systemu.
+* **Założenia:** System działa zdalnie, potrzebne połączenie z internetem. Użytkownik posiada konto w systemie.
+* **Częstotliwość:** Co najmniej raz dziennie.
+* **Podstawowy przebieg:**
+    1. Użytkownik przechodzi na stronę web systemu w przeglądarce.
+    2. Użytkownik loguje się do systemu przy pomocy loginu i hasła.
+    3. System sprawdza dane konta.
+    4. System loguje użytkownika przenosząc go na stronę główną systemu z dostępem do wszystkich funkcjonalności.
+    5. Użytkownik korzysta z funkcjonalności systemu.
+* **Problemy:**
+    + Brak dostępu do internetu.
+    + Błędnie podane dane logowania.
+    + Podane dane nie znajdują się w bazie.
 
 # UC00X
 * **Opis:** Klient ma możliwość pobrania z Monitora listy wszystkich monitorowanych zasobów i dostarczanych dla nich
