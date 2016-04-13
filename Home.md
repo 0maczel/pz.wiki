@@ -4,7 +4,7 @@ Założenia projektowe:<br>
 [Klient automatyczny](https://github.com/0maczel/pz/wiki/Klient-automatyczny---za%C5%82o%C5%BCenia)<br>
 [Klient Webowy](https://github.com/0maczel/pz/wiki/Klient-Webowy)<br>
 Monitor<br>
-Sensor<br>
+[Sensor](https://github.com/0maczel/pz/wiki/Sensory-za%C5%82o%C5%BCenia)<br>
 
 
 
