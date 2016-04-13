@@ -1,6 +1,10 @@
 # Agenda 15.03:
 - Przygotowanie do 7 kwietnia projektu całego systemu - najważniejszy draft REST API, do umieszczenia na github'ie.
 - Podział na podzespoły (podział dostępny na wiki)
+     - Podzespół zajmujący się częścią Web-ową projektu +GUI
+     - Podzespół zajmujący się częścią Monitorów
+     - Podzespół zajmujący się częścią Sensorów
+     - Podzespół zajmujący się klientem automatycznym
 - Każdy podzespół - czyli Sensory, Monitory itp. są odpowiedzialne za projekt tych komponentów- określenie w podzespołach osoby kontaktowej, w celu kontaktu z innymi podzespołami.
 - Podzespoły pracują ze sobą dzięki czemu nie musimy zwoływać się wszyscy razem co tydzień.
 - Każdy podzespół określa w jakiej technologii pracuje.
