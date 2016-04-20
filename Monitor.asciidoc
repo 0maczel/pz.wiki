@@ -1,0 +1,27 @@
+Funcjonalności reazlizowane przez monitor są wzglednie proste. Wymagania nie określają żadnej autoryzacji/autentykacji ze strony klientów (nadsyłających/pobierających dane), więc zapewne takowa się nie pojawi. Spełnione zostanie zapewne minimum wymagane do rejestracji sensorów, aby zachować względną spójność danych.
+
+Monitor generalnie ma dwie, względnie trzy funkcjonalności
+
+*1. Zapisywanie pomiaru z sensora*
+
+Tutaj specyfikacja jest niekompletna. Podaje, że sensor wysyła określone pomiary, ale nie wiadomo kto je określa. Skoro zatem istnieje przesyłanie metadanych mierzonej wartości, istnieje szansa, że pomiary wskazujące na ten sam typ (CPU) mogą zostać wysłane z różnych sensorów pod różną nazwą. Skłania to do uzależnienia typu pomiaru od nadsyłającego zasobu tj. każdy sensor ma własną listę mierzonych parametrów. (No chyba, że coś źle zrozumiałem).
+
+*2. Wystawianie danych na zewnątrz*
+
+Nie ma wielkiej filozofii. Zestaw metod wystawiających najbardziej zewnętrzne zasoby (listę sensorów i typów ich pomiarów itp..., które de facto wystarczają, aby otrzymać dowolną kombinację).
+
+*3. Konfiguracja pomiarów złożonych*
+
+Nieprecyzyjna specyfikacja. Ponieważ monitor nie śledzi w żaden sposób aktywności użytkowników, więcej sensu miałoby przechowywanie pomiarów zagregowanych (definicji) po stronie klienta webowego, który i tak musi mieć własną warstwę persystencji. Ten może odpytywać monitor w postaci konkretnego zapytania, niezawierającego typy mierzonych wartości, zakresy dat i interwały. Monitor może w sumie posiadać jakąś autoryzację lub rejestrować użytkowników, ale skoro nie ma żadnej relacji pomiędzy zasobami/sensorami a użytkownikiem, to co zatem miałoby być podstawą do wiązania monitora z użytkownikiem?
+
+*Wniosek: Monitor nie powinien przechowywać definicji pomiarów agregowanych, a udostępniać metodę pozwalającą na pobranie dowolnego pomiaru agregowanego jedynie w oparciu o zapytanie(typ, zakres czasowy, interwał).*
+
+Proponowane rozwiązanie:
+Aplikacja wystawiająca api RESTowe, prawdopodobnie standalone z własną, zagnieżdżona bazą danych. Nie ma sensu komplikować tego bardziej i dorzucać do stosu kontener serwletów, aczkolwiek nie jest to wykluczone.
+
+Proponowane technologie:
+
+ * Java
+ * Hibernate
+ * JAXRS/Spring/CXF (rest api)
+ * Maven (dependency management, build tool)
