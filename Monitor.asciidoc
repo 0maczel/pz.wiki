@@ -1,4 +1,4 @@
-Funcjonalności reazlizowane przez monitor są wzglednie proste. Wymagania nie określają żadnej autoryzacji/autentykacji ze strony klientów (nadsyłających/pobierających dane), więc zapewne takowa się nie pojawi. Spełnione zostanie zapewne minimum wymagane do rejestracji sensorów, aby zachować względną spójność danych.
+Funcjonalności reazlizowane przez monitor są wzglednie proste. Wymagania nie określają żadnej autoryzacji/uwierzytelniania ze strony klientów (nadsyłających/pobierających dane), więc zapewne takowa się nie pojawi. Spełnione zostanie zapewne minimum wymagane do rejestracji sensorów, aby zachować względną spójność danych.
 
 Monitor generalnie ma dwie, względnie trzy funkcjonalności
 
