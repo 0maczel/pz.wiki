@@ -1,3 +1,5 @@
+projekt jest dostępny tutaj : https://github.com/niemar/pz-web-client
+
 Klient Webowy zgodnie założeniami projektu, komunikuje się się z monitorami poprzez REST API.
 Adresy URI monitorów zostaną wczytane z pliku konfiguracyjnego wraz ze startem aplikacji.
 Funkcjonalność aplikacji zgodna ze specyfikacją - patrz Projekt specyfikacja PZ 2016.pdf .
