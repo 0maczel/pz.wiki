@@ -6,7 +6,11 @@ projekt działania podstawowych scenariuszy użycia systemu z wykorzystaniem int
 * Dokument opisujący projekt API.
 
 ## Zrealizowano:
+* Przedstawienie REST API
+* Przedstawienie podziału zespołu na poszczególne podzespoły (pomysł spodobał się prowadzącemu)
 
+## Wnioski:
+Zrealizowaliśmy wszystkie cele, które zostały założone na pierwszy KM. Prowadzącemu spodobał się plan naszej pracy, czyli podział na podzespoły i komunikację liderów podzespołów, choć miał wątpliwości co do poprawności podziału. Nie obeszło się również bez uwag do API. Wszelkie uwagi zostały spisane przez Team Manager'a i przekazane do zespołu,
 
 # KM2: 6 maja 2016
 ## Cel:
