@@ -1,6 +1,6 @@
 # Projekt Programowanie Zespołowe
 
-### Witaj na stronie Wiki poświęconej projektowi tworzonego na potrzeby przedmiotu Programowanie Zespołowego.<br>
+Witaj na stronie wiki projektu tworzonego na potrzeby przedmiotu Programowanie Zespołowe.<br><br>
 Celem projektu jest stworzenie systemu monitorowania rozproszonych zasobów komputerowych, takich jak: obciążenia CPU, zużycia pamięci RAM.[więcej...](https://github.com/0maczel/pz/wiki/Wizja)
 
 ### Aktualna wersja API:<br>
@@ -11,6 +11,12 @@ Celem projektu jest stworzenie systemu monitorowania rozproszonych zasobów komp
 [Klient Webowy](https://github.com/0maczel/pz/wiki/Klient-Webowy)<br>
 [[Monitor|Monitor]]<br>
 [Sensor](https://github.com/0maczel/pz/wiki/Sensory-za%C5%82o%C5%BCenia)<br>
+
+### Postawione cele i ich realizacja
+[Kamienie milowe](https://github.com/0maczel/pz/wiki/Kamienie-milowe)
+
+### Członkowie zespołu
+[Podzespoły](https://github.com/0maczel/pz/wiki/Podzespo%C5%82y-i-cz%C5%82onkowie)
 
 
 
