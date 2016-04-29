@@ -5,6 +5,8 @@ Celem projektu jest stworzenie systemu monitorowania rozproszonych zasobów komp
 
 ### Aktualna wersja API:<br>
 [REST API](https://github.com/0maczel/pz/blob/master/dokumentacja/REST%20API%20v2.pdf)
+Historia API:<br>
+[REST API v1](https://github.com/0maczel/pz/blob/master/dokumentacja/REST_API.pdf)
 
 ### Założenia projektowe:<br>
 [Klient automatyczny](https://github.com/0maczel/pz/wiki/Klient-automatyczny---za%C5%82o%C5%BCenia)<br>
