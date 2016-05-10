@@ -4,9 +4,10 @@ Witaj na stronie wiki projektu tworzonego na potrzeby przedmiotu Programowanie Z
 Celem projektu jest stworzenie systemu monitorowania rozproszonych zasobów komputerowych, takich jak: obciążenia CPU, zużycia pamięci RAM.[więcej...](https://github.com/0maczel/pz/wiki/Wizja)
 
 ### Aktualna wersja API:<br>
-[REST API](https://github.com/0maczel/pz/blob/master/dokumentacja/REST%20API%20v2.pdf)<br><br>
+[REST API](https://github.com/0maczel/pz/blob/master/dokumentacja/REST%20API/REST%20API%20v3.pdf)<br><br>
 Historia API:<br>
-[REST API v1](https://github.com/0maczel/pz/blob/master/dokumentacja/REST_API.pdf)
+[REST API v2](https://github.com/0maczel/pz/blob/master/dokumentacja/REST%20API/REST%20API%20v2.pdf)
+[REST API v1](https://github.com/0maczel/pz/blob/master/dokumentacja/REST%20API/REST%20API%20v1.pdf)
 
 ### Założenia projektowe:<br>
 [Klient automatyczny](https://github.com/0maczel/pz/wiki/Klient-automatyczny---za%C5%82o%C5%BCenia)<br>
