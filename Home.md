@@ -6,6 +6,7 @@ Celem projektu jest stworzenie systemu monitorowania rozproszonych zasobów komp
 ### Aktualna wersja API:<br>
 [REST API](https://github.com/0maczel/pz/blob/master/dokumentacja/REST%20API/REST%20API%20v7.pdf)<br><br>
 Historia API:<br>
+[REST API v7](https://github.com/0maczel/pz/blob/master/dokumentacja/REST%20API/REST%20API%20v7.pdf)<br>
 [REST API v6](https://github.com/0maczel/pz/blob/master/dokumentacja/REST%20API/REST%20API%20v6.pdf)<br>
 [REST API v5](https://github.com/0maczel/pz/blob/master/dokumentacja/REST%20API/REST%20API%20v5.pdf)<br>
 [REST API v4](https://github.com/0maczel/pz/blob/master/dokumentacja/REST%20API/REST%20API%20v4.pdf)<br>
