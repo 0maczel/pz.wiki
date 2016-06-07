@@ -1,4 +1,4 @@
-[Klient automatyczny](#klient-automatyczny)
+1. [Klient automatyczny](#klient-automatyczny)
 
 # Klient automatyczny
 W celu uruchomienia aplikacji Klient Automatyczny trzeba wyposażyć środowisko w dwie rzeczy:
