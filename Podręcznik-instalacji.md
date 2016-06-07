@@ -1,3 +1,5 @@
+[Klient automatyczny](#Klient automatyczny)
+
 # Klient automatyczny
 W celu uruchomienia aplikacji Klient Automatyczny trzeba wyposażyć środowisko w dwie rzeczy:
 * Interpreter języka Python w wersji 2.7 dla swojej platformy, który można pobrać z oficjalnej strony
