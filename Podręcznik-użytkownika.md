@@ -60,3 +60,8 @@ coming soon
 coming soon
 
 # Sensor
+Uruchomienie sensora możliwe jest na 2 sposoby:
+-z poziomu eksploratora Windows, klikając we wcześniej pobranym folderze StartSensor plik sensor.bat
+![Sensor w eksploratorze](https://github.com/0maczel/pz/blob/master/dokumentacja/SensoryPodrecznik/01.jpg)
+-z poziomu konsoli, znajdując się w folderze StartSensor wpisując komendę:
+
