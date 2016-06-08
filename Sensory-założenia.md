@@ -24,3 +24,27 @@ Np. dla katalogu z biblioteką sigar umieszczonego na dysku C: i z plikiem konfi
 java -Djava.library.path=C:\hyperic-sigar-1.6.4\sigar-bin\lib -jar PZSensor-1.0-SNAPSHOT-jar-with-dependencies.jar config.txt
 
 W celu ułatwienia użycia sensora, udostępniona została paczka z wszystkimi potrzebnymi plikami [StartSensor](https://github.com/0maczel/pz/tree/master/StartSensor). Po pobraniu folderu, wykonujemy w nim plik "sensor.bat", który uruchomi proste GUI sensora i pozwoli na uruchomienie sensora.
+
+Sensor wykorzystuje plik konfiguracyjny config.txt, z którego pobiera dane. Jeśli plik nie istnieje, zostanie on utworzony po wciśnięciu przycisku "Start sensor".
+Akceptowane przez system są 2 wersje pliku konfiguracyjnego:
+
+`{
+    "interval": "5",
+    "monitorURL": "http://localhost:8080",
+    "metrics": [
+        {"metricName": "CPU"}, 
+        {"metricName": "MEM"}
+    ]
+}`
+lub
+`{
+    "interval": "5",
+    "hostName": "zeus",
+    "monitorURL": "http://localhost:8080",
+    "metrics": [
+        {"metricName": "CPU"}, 
+        {"metricName": "MEM"}
+    ]
+}`
+
+Po wciśnięciu przycisku "Start sensor", w razie wprowadzenia zmian zostanie nadpisany plik konfiguracyjny.
