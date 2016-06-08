@@ -90,15 +90,10 @@ Akceptowane przez system są 2 wersje pliku konfiguracyjnego:
 `{
     "interval": "5",
     "monitorURL": "http://localhost:8080",
-
     "metrics": [
-
         {"metricName": "CPU"}, 
-
         {"metricName": "MEM"}
-
     ]
-
 }`
 
 lub
