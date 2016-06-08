@@ -1,4 +1,7 @@
 1. [Klient automatyczny](#klient-automatyczny)
+2. [Klient webowy](#klient-webowy)
+3. [Monitor](#monitor)
+4. [Sensor](#sensor)
 
 # Klient automatyczny
 
@@ -49,3 +52,11 @@ Parametry można między sobą łączyć. Poniżej przedstawione zostaną przyk�
 `python main.py --limit 3`
 
 [[images/limit_option_used.PNG]]
+
+# Klient webowy
+coming soon
+
+# Monitor
+coming soon
+
+# Sensor
