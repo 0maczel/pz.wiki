@@ -62,11 +62,11 @@ coming soon
 # Sensor
 Uruchomienie sensora możliwe jest na 2 sposoby:
 
-    *z poziomu eksploratora Windows, we wcześniej pobranym folderze StartSensor, uruchamiamy plik wsadowy "sensor.bat"
+* z poziomu eksploratora Windows, we wcześniej pobranym folderze StartSensor, uruchamiamy plik wsadowy "sensor.bat"
 
 ![Sensor w eksploratorze](https://github.com/0maczel/pz/blob/master/dokumentacja/SensoryPodrecznik/01.jpg)
 
-    *z poziomu konsoli, znajdując się w folderze StartSensor wpisując komendę:
+* z poziomu konsoli, znajdując się w folderze StartSensor wpisując komendę:
 
 ![Sensor w konsoli](https://github.com/0maczel/pz/blob/master/dokumentacja/SensoryPodrecznik/02.jpg)
 
