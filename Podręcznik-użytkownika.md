@@ -73,11 +73,8 @@ Uruchomienie sensora możliwe jest na 2 sposoby:
 `java -Djava.library.path=C:\hyperic-sigar-1.6.4\sigar-bin\lib -jar PZSensor-1.0-SNAPSHOT-jar-with-dependencies.jar config.txt`
 
 Po uruchomieniu sensora, pojawi się nam proste GUI, w którym należy uzupełnić kolejno:
-
 - Interval (czas)- podawany w sekundach, oznacza co ile sekund sensor będzie wysyłał dane
-
 - Host name (nazwa hosta)- opcjonalne pole pozwalające identyfikować nasze pomiary w bazach monitorów
-
 - Monitor URL (adres URL lub IP monitora)- adres monitora, do którego sensor będzie wysyłał informacje
 
 ![Sensor GUI](https://github.com/0maczel/pz/blob/master/dokumentacja/SensoryPodrecznik/03.jpg)
