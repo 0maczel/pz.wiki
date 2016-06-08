@@ -24,7 +24,7 @@ Historia API:<br>
 ### Podręcznik instalacji
 [Podręcznik instalacji](https://github.com/0maczel/pz/wiki/Podr%C4%99cznik-instalacji)
 
-### Podręcznik instalacji
+### Podręcznik użytkownika
 [Podręcznik użytkownika](https://github.com/0maczel/pz/wiki/Podr%C4%99cznik-u%C5%BCytkownika)
 
 ### Postawione cele i ich realizacja
