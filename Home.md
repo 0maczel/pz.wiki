@@ -21,6 +21,12 @@ Historia API:<br>
 [[Monitor|Monitor]]<br>
 [Sensor](https://github.com/0maczel/pz/wiki/Sensory-za%C5%82o%C5%BCenia)<br>
 
+### Podręcznik instalacji
+[Podręcznik instalacji](https://github.com/0maczel/pz/wiki/Podr%C4%99cznik-instalacji)
+
+### Podręcznik instalacji
+[Podręcznik użytkownika](https://github.com/0maczel/pz/wiki/Podr%C4%99cznik-u%C5%BCytkownika)
+
 ### Postawione cele i ich realizacja
 [Kamienie milowe](https://github.com/0maczel/pz/wiki/Kamienie-milowe)
 
