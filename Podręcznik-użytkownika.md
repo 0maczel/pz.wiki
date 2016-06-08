@@ -1,7 +1,5 @@
 1. [Klient automatyczny](#klient-automatyczny)
-2. [Klient webowy](#klient-webowy)
-3. [Monitor](#monitor)
-4. [Sensor](#sensor)
+2. [Sensor](#sensor)
 
 # Klient automatyczny
 
@@ -53,11 +51,6 @@ Parametry można między sobą łączyć. Poniżej przedstawione zostaną przyk�
 
 [[images/limit_option_used.PNG]]
 
-# Klient webowy
-coming soon
-
-# Monitor
-coming soon
 
 # Sensor
 Uruchomienie sensora możliwe jest na 2 sposoby:
