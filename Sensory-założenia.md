@@ -36,7 +36,9 @@ Akceptowane przez system są 2 wersje pliku konfiguracyjnego:
         {"metricName": "MEM"}
     ]
 }`
+
 lub
+
 `{
     "interval": "5",
     "hostName": "zeus",
