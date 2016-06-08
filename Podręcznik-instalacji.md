@@ -1,4 +1,5 @@
 1. [Klient automatyczny](#klient-automatyczny)
+2. [Monitor](#monitor)
 
 # Klient automatyczny
 W celu uruchomienia aplikacji Klient Automatyczny trzeba wyposażyć środowisko w dwie rzeczy:
@@ -32,3 +33,11 @@ Odswiezanie = 10
 Każdy monitor, który chcemy wyświetlić musi posiadać swoją unikatową nazwę rozpoczynającą się od _Monitor_. Każdemu musimy przypisać adres URL, pod którym dostępny jest monitor.
 
 Parametr _Odswiezanie_ odpowiada za czas w sekundach pomiędzy kolejnymi wyświetleniami listy (również pobieraniem danych). W przypadku podania niepoprawnej wartości bądź jej braku odświeżanie następuje co 5 sekund.
+
+# Monitor
+Paczkę z monitorem można pobrać z [tego adresu](https://github.com/0maczel/pz/blob/master/monitor/Monitor.zip).
+Zip należy rozpakować, a jego zawartość uruchomić poleceniem:
+
+java -jar monitor-server.jar
+
+W pliku monitor.properties znajduje się konfiguracja aplikacji. Należy się upewnić, że na maszynie nie działa już jakaś aplikacja na tym samym porcie na którym ma wystartować monitor.
