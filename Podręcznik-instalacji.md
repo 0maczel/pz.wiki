@@ -1,5 +1,6 @@
 1. [Klient automatyczny](#klient-automatyczny)
 2. [Monitor](#monitor)
+3. [Sensor](#sensor)
 
 # Klient automatyczny
 W celu uruchomienia aplikacji Klient Automatyczny trzeba wyposażyć środowisko w dwie rzeczy:
@@ -41,3 +42,33 @@ Zip należy rozpakować, a jego zawartość uruchomić poleceniem:
 java -jar monitor-server.jar
 
 W pliku monitor.properties znajduje się konfiguracja aplikacji. Należy się upewnić, że na maszynie nie działa już jakaś aplikacja na tym samym porcie na którym ma wystartować monitor.
+
+
+# Sensor
+Do uruchomienia sensora potrzebna jest biblioteka SIGAR binarki można pobrać np. [stąd](https://sourceforge.net/projects/sigar/?source=typ_redirect).
+
+W celu ułatwienia użycia sensora, udostępniona została paczka z wszystkimi potrzebnymi plikami [StartSensor](https://github.com/0maczel/pz/tree/master/StartSensor). Po pobraniu folderu, wykonujemy w nim plik "sensor.bat", który uruchomi proste GUI sensora, które pozwala na uruchomienie sensora.
+
+Sensor wykorzystuje plik konfiguracyjny config.txt, z którego pobiera dane startowe. Jeśli plik nie istnieje, zostanie on utworzony przed uruchomieniem sensora. Plik powinien znajdować się w folderze, z którego uruchamiamy sensor, (np. StartSensor). Jeśli plik nie istnieje, zostanie on utworzony po wciśnięciu przycisku "Start sensor".
+Akceptowane przez system są 2 wersje pliku konfiguracyjnego:
+
+`{
+    "interval": "5",
+    "monitorURL": "http://localhost:8080",
+    "metrics": [
+        {"metricName": "CPU"}, 
+        {"metricName": "MEM"}
+    ]
+}`
+
+lub
+
+`{
+    "interval": "5",
+    "hostName": "zeus",
+    "monitorURL": "http://localhost:8080",
+    "metrics": [
+        {"metricName": "CPU"}, 
+        {"metricName": "MEM"}
+    ]
+}`
